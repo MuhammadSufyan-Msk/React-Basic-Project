@@ -1,0 +1,47 @@
+.counter-container {
+    background: #f8fafc;
+    color: #1d4ed8;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: space-between;
+    justify-content: center;
+}
+
+.count-display {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 1rem 0;
+    color: #2563eb;
+}
+
+.btn-group button {
+    margin: 0.3rem;
+    padding: 0.5rem 1rem;
+    font-size: 1.2rem;
+    border: none;
+    background: #2563eb;
+    color: white;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-group button:hover {
+    background: #1d4ed8;
+}
+
+.step-input {
+    margin-top: 1rem;
+}
+
+.step-input input {
+    width: 60px;
+    padding: 0.2rem;
+    text-align: center;
+}
